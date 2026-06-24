@@ -1,0 +1,55 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+*.war
+*.ear
+
+# Compiled Java
+*.class
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.factorypath
+
+# IDE - VS Code
+.vscode/
+*.swp
+*.swo
+
+# Claude AI
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Logs
+*.log
+log/
+logs/
+
+# Environment & secrets
+*.env
+application-local.yml
+application-local.yaml
+application-dev.yml
+application-dev.yaml
+*.key
+*.p12
+*.pfx
+*.cert
+
+# Temp files
+*.tmp
+*~
